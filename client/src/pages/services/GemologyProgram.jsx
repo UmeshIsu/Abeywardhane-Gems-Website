@@ -16,6 +16,7 @@ import {
 import PageHeader from '@/components/layout/PageHeader';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
 import Reveal from '@/components/ui/Reveal';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 import { whatsappHref } from '@/lib/whatsapp';
 import SEO from '@/components/layout/SEO';
 import { graph, serviceSchema } from '@/lib/seo';
@@ -170,6 +171,10 @@ export default function GemologyProgram() {
               'radial-gradient(800px 500px at 90% 10%, rgba(47,76,219,0.08) 0%, transparent 60%), radial-gradient(700px 500px at 5% 90%, rgba(201,161,74,0.10) 0%, transparent 60%)',
           }}
         />
+        <BrandWatermark
+          tone="dark"
+          className="w-[340px] lg:w-[480px] left-[-9%] bottom-[-12%] opacity-[0.05]"
+        />
 
         <div className="relative container-x">
           <Reveal>
@@ -246,8 +251,12 @@ export default function GemologyProgram() {
       </section>
 
       {/* ===================== GARDEN GALLERY ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermark
+          tone="dark"
+          className="w-[340px] lg:w-[500px] right-[-9%] top-[6%] opacity-[0.05]"
+        />
+        <div className="relative container-x">
           <Reveal>
             <div className="flex flex-wrap items-end justify-between gap-6 mb-12 max-w-6xl">
               <div className="max-w-2xl">
@@ -396,8 +405,12 @@ export default function GemologyProgram() {
       </section>
 
       {/* ===================== HOW IT WORKS — 4 STEPS ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-cream">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-cream relative overflow-hidden">
+        <BrandWatermark
+          tone="dark"
+          className="w-[340px] lg:w-[480px] left-[-9%] top-1/2 -translate-y-1/2 opacity-[0.05]"
+        />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-3xl mb-14 text-center mx-auto">
               <span className="eyebrow">How the Program Runs</span>

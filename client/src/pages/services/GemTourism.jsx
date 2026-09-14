@@ -21,6 +21,7 @@ import {
 import PageHeader from '@/components/layout/PageHeader';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
 import Reveal from '@/components/ui/Reveal';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 import { whatsappHref } from '@/lib/whatsapp';
 import SEO from '@/components/layout/SEO';
 import { graph, serviceSchema } from '@/lib/seo';
@@ -124,6 +125,10 @@ export default function GemTourism() {
       {/* ===================== HOOK INTRO ===================== */}
       <section className="py-20 lg:py-28 bg-white relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none opacity-50" style={{ background: 'radial-gradient(900px 500px at 85% 10%, rgba(47,76,219,0.08) 0%, transparent 60%), radial-gradient(700px 400px at 5% 95%, rgba(201,161,74,0.10) 0%, transparent 60%)' }} />
+        <BrandWatermark
+          tone="dark"
+          className="w-[340px] lg:w-[480px] left-[-9%] bottom-[-12%] opacity-[0.05]"
+        />
         <div className="relative container-x">
           <Reveal>
             <div className="inline-flex items-center gap-2 bg-gold/10 text-gold px-4 py-2 rounded-full mb-6 border border-gold/20">

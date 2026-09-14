@@ -1,13 +1,18 @@
 import { Quote } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 import { testimonials } from '@/data/company';
 
 /* Modern, trust-building testimonial layout. */
 export default function Testimonials() {
   return (
-    <section className="py-14 sm:py-20 lg:py-24 bg-white">
-      <div className="container-x">
-        <div className="flex flex-wrap items-end justify-between gap-8 mb-12">
+    <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+      <BrandWatermark
+        tone="dark"
+        className="w-[360px] lg:w-[520px] right-[-9%] top-[2%] opacity-[0.05]"
+      />
+      <div className="relative container-x">
+        <div className="flex flex-wrap items-end justify-start gap-8 lg:gap-16 mb-12">
           <div className="max-w-2xl">
             <Reveal><span className="eyebrow">In Their Words</span></Reveal>
             <Reveal delay={0.1}>

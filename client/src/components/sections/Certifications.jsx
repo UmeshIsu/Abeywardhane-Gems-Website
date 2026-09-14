@@ -1,11 +1,13 @@
 import Reveal from '@/components/ui/Reveal';
+import { BrandWatermarkScatter } from '@/components/ui/BrandWatermark';
 import { certifications } from '@/data/company';
 
 /* Luxury trust section: certification & quality-assurance pillars. */
 export default function Certifications() {
   return (
-    <section className="py-14 sm:py-20 lg:py-24 bg-cream">
-      <div className="container-x">
+    <section className="py-14 sm:py-20 lg:py-24 bg-cream relative overflow-hidden">
+      <BrandWatermarkScatter variant="b" />
+      <div className="relative container-x">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <Reveal><span className="eyebrow justify-center">Certification & Assurance</span></Reveal>
           <Reveal delay={0.1}>

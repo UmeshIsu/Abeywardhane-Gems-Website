@@ -4,6 +4,7 @@ import { ArrowRight, ShieldCheck, Award, HandCoins, Sparkles } from 'lucide-reac
 import PageHeader from '@/components/layout/PageHeader';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
 import Reveal from '@/components/ui/Reveal';
+import { BrandWatermarkScatter } from '@/components/ui/BrandWatermark';
 import { whatsappHref } from '@/lib/whatsapp';
 import SEO from '@/components/layout/SEO';
 import { graph, serviceSchema } from '@/lib/seo';
@@ -82,8 +83,9 @@ export default function GemPurchasing() {
       />
 
       {/* ===================== INTRO ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermarkScatter variant="c" />
+        <div className="relative container-x">
           <Reveal>
             <div className="grid lg:grid-cols-[100px_1fr] gap-6 lg:gap-10 items-start max-w-5xl">
               <div className="w-14 h-14 lg:w-16 lg:h-16 rounded-2xl bg-sapphire-light grid place-items-center font-display text-3xl lg:text-4xl text-sapphire font-medium leading-none shrink-0">
@@ -105,8 +107,9 @@ export default function GemPurchasing() {
       </section>
 
       {/* ===================== OUR GEM PURCHASING SERVICE ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-cream">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-cream relative overflow-hidden">
+        <BrandWatermarkScatter variant="a" />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-4xl mb-12">
               <span className="eyebrow">For Buyers</span>
@@ -163,8 +166,9 @@ export default function GemPurchasing() {
       </section>
 
       {/* ===================== OUR GEM SELLING SERVICE ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermarkScatter variant="b" />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-4xl mb-12">
               <span className="eyebrow">For Sellers</span>

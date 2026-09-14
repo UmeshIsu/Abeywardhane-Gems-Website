@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import Reveal from '@/components/ui/Reveal';
 import Button from '@/components/ui/Button';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 import { gems } from '@/data/gems';
 
 /* Map collection cards to their dedicated gemstone money pages (where one exists). */
@@ -15,8 +16,16 @@ const gemPagePath = {
 
 export default function Collection() {
   return (
-    <section id="collection" className="py-14 sm:py-20 lg:py-24 bg-white">
-      <div className="container-x">
+    <section id="collection" className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+      <BrandWatermark
+        tone="dark"
+        className="w-[360px] lg:w-[520px] left-[-9%] top-1/2 -translate-y-1/2 opacity-[0.05]"
+      />
+      <BrandWatermark
+        tone="dark"
+        className="w-[360px] lg:w-[520px] right-[-9%] top-[2%] opacity-[0.05]"
+      />
+      <div className="relative container-x">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <Reveal><span className="eyebrow">See Our Latest</span></Reveal>
           <Reveal delay={0.1}>

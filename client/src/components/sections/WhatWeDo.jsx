@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Reveal from '@/components/ui/Reveal';
 import Button from '@/components/ui/Button';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 import { useCountUp } from '@/hooks/useCountUp';
 
 export default function WhatWeDo() {
@@ -27,13 +28,18 @@ export default function WhatWeDo() {
 
   return (
     <section
-      className="py-14 sm:py-20 lg:py-24 relative"
+      id="what-we-do"
+      className="py-14 sm:py-20 lg:py-24 relative overflow-hidden"
       style={{
         background:
           'radial-gradient(1200px 600px at 90% -10%, #e8edff 0%, transparent 60%), #fff',
       }}
     >
-      <div className="container-x">
+      <BrandWatermark
+        tone="dark"
+        className="w-[220px] lg:w-[340px] left-[-3%] top-[6%] opacity-[0.06]"
+      />
+      <div className="relative container-x">
         <div className="grid lg:grid-cols-[1.05fr_1fr] gap-12 lg:gap-16 items-center">
           <div ref={ref}>
             <Reveal><span className="eyebrow">What We Do</span></Reveal>

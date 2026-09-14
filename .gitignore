@@ -9,3 +9,4 @@ build/
 .idea/
 # Ignore package files, readmes, and upgrade notes
 
+.claude

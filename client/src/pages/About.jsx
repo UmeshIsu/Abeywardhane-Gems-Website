@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Award, BadgeCheck, UserRound } from 'lucide-react';
 import PageHeader from '@/components/layout/PageHeader';
 import Reveal from '@/components/ui/Reveal';
+import BrandWatermark, { BrandWatermarkScatter } from '@/components/ui/BrandWatermark';
 import SEO from '@/components/layout/SEO';
 import CtaBand from '@/components/sections/CtaBand';
 import Picture from '@/components/ui/Picture';
@@ -38,8 +39,20 @@ export default function About() {
       />
 
       {/* ===================== STORY ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-16 items-center">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermark
+          tone="dark"
+          className="w-[220px] lg:w-[340px] left-[-3%] top-[2%] opacity-[0.06]"
+        />
+        <BrandWatermark
+          tone="dark"
+          className="w-[70px] lg:w-[120px] left-[48%] bottom-[4%] rotate-6 opacity-[0.06]"
+        />
+        <BrandWatermark
+          tone="dark"
+          className="w-[100px] lg:w-[170px] right-[2%] top-[34%] rotate-[8deg] opacity-[0.06]"
+        />
+        <div className="relative container-x grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-16 items-center">
           <Reveal>
             <div>
               <span className="eyebrow">From the Island of Gems</span>
@@ -88,8 +101,9 @@ export default function About() {
       </section>
 
       {/* ===================== MINE-TO-MARKET JOURNEY ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermarkScatter variant="b" />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-3xl mb-12">
               <span className="eyebrow">How We Work</span>
@@ -115,8 +129,9 @@ export default function About() {
       </section>
 
       {/* ===================== AUTHENTICITY PROCESS ===================== */}
-      <section className="py-14 sm:py-20 bg-cream">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 bg-cream relative overflow-hidden">
+        <BrandWatermarkScatter variant="c" />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-3xl mb-12">
               <span className="eyebrow">Our Guarantee</span>
@@ -143,8 +158,12 @@ export default function About() {
       </section>
 
       {/* ===================== TEAM ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermark
+          tone="dark"
+          className="w-[340px] lg:w-[500px] left-[-9%] top-1/2 -translate-y-1/2 opacity-[0.05]"
+        />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-3xl mb-12">
               <span className="eyebrow">The People Behind the Gems</span>
@@ -200,8 +219,9 @@ export default function About() {
       )}
 
       {/* ===================== WHY BUYERS TRUST US ===================== */}
-      <section className="py-14 sm:py-20 lg:py-24 bg-white">
-        <div className="container-x">
+      <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
+        <BrandWatermarkScatter variant="a" />
+        <div className="relative container-x">
           <Reveal>
             <div className="max-w-3xl mb-12">
               <span className="eyebrow">Why International Buyers Choose Us</span>

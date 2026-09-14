@@ -1,11 +1,24 @@
 import Reveal from '@/components/ui/Reveal';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 import { differentiators } from '@/data/company';
 
 /* "Why international buyers choose us" — credibility differentiators. */
 export default function WhyUs() {
   return (
     <section className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden">
-      <div className="container-x">
+      <BrandWatermark
+        tone="dark"
+        className="w-[220px] lg:w-[340px] left-[-3%] top-[2%] opacity-[0.06]"
+      />
+      <BrandWatermark
+        tone="dark"
+        className="w-[70px] lg:w-[120px] left-[48%] bottom-[4%] rotate-6 opacity-[0.06]"
+      />
+      <BrandWatermark
+        tone="dark"
+        className="w-[100px] lg:w-[170px] right-[2%] top-[34%] rotate-[8deg] opacity-[0.06]"
+      />
+      <div className="relative container-x">
         <div className="flex flex-wrap items-end justify-between gap-8 mb-12">
           <div className="max-w-2xl">
             <Reveal><span className="eyebrow">Why Abeywardhane</span></Reveal>

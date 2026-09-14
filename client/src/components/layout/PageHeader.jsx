@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Head } from 'vite-react-ssg';
 import { breadcrumbSchema, graph } from '@/lib/seo';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 
 /**
  * Premium dark header at the top of every inner page.
@@ -27,6 +28,10 @@ export default function PageHeader({ eyebrow, title, breadcrumb = [] }) {
         }}
       />
       <div className="absolute inset-0 bg-grid-faint [background-size:52px_52px] opacity-[0.08]" />
+      <BrandWatermark
+        tone="light"
+        className="w-[320px] sm:w-[420px] lg:w-[560px] right-[-8%] lg:right-[3%] top-1/2 -translate-y-1/2 opacity-[0.10]"
+      />
 
       <div className="relative container-x">
         {eyebrow && (

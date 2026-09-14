@@ -4,6 +4,7 @@ import { whatsappHref } from '@/lib/whatsapp';
 import { contactInfo, socialLinks } from '@/data/site';
 import { gemstoneLinks } from '@/data/gemstones';
 import Picture from '@/components/ui/Picture';
+import BrandWatermark from '@/components/ui/BrandWatermark';
 
 const WhatsAppIcon = (props) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
@@ -20,6 +21,10 @@ export default function Footer() {
       <div
         className="absolute inset-0 opacity-40 pointer-events-none"
         style={{ background: 'radial-gradient(700px 360px at 90% 0%, rgba(37,99,235,0.30), transparent 60%)' }}
+      />
+      <BrandWatermark
+        tone="light"
+        className="w-[340px] sm:w-[440px] lg:w-[560px] right-[-10%] sm:right-[-4%] bottom-[-16%] opacity-[0.09]"
       />
       <div className="relative container-x pt-16 pb-6">
         <div className="grid lg:grid-cols-[1.3fr_1fr_1fr_1fr_1.1fr] gap-10 mb-12 items-start">
