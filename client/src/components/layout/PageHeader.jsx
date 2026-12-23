@@ -36,7 +36,6 @@ export default function PageHeader({ eyebrow, title, breadcrumb = [] }) {
       <div className="relative container-x">
         {eyebrow && (
           <div className="inline-flex items-center gap-2.5 text-xs tracking-[0.28em] uppercase text-electric font-bold mb-4">
-            <span className="block w-6 h-px bg-electric/70" />
             {eyebrow}
           </div>
         )}

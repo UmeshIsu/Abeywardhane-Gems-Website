@@ -18,7 +18,7 @@ export default function CtaBand() {
             <div>
               <div className="text-xs tracking-[0.28em] uppercase text-electric font-bold mb-3">Begin a partnership</div>
               <h2 className="font-display font-medium leading-[1.1] mb-4" style={{ fontSize: 'clamp(1.8rem,3.5vw,2.6rem)' }}>
-                Source Ceylon's finest gems with <span className="italic text-frost">complete confidence</span>.
+                Source Ceylon's finest gems with complete confidence.
               </h2>
               <p className="text-white/70 max-w-xl text-sm">
                 Whether you're buying, selling, or planning a visit to the source, talk to our gemologists. An expert opinion costs nothing.

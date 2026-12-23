@@ -42,10 +42,6 @@
     @apply inline-flex items-center gap-2.5 text-[1.15rem] tracking-[0.18em] uppercase text-sapphire font-extrabold mb-4;
   }
 
-  .eyebrow::before {
-    content: '';
-    @apply block w-6 h-px bg-sapphire/60;
-  }
 
   /* Fluid luxury display scale */
   .display-xl {
@@ -61,8 +57,7 @@
   }
 
   .section-title em {
-    @apply not-italic text-sapphire;
-    font-style: italic;
+    @apply not-italic;
   }
 
   .lead {

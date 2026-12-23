@@ -139,7 +139,7 @@ export default function GemTourism() {
           <Reveal delay={0.05}>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.04] tracking-tight text-ink max-w-5xl mb-6">
               More than a gem trip.<br />
-              <span className="text-sapphire italic font-medium">A complete Sri Lankan experience.</span>
+              A complete Sri Lankan experience.
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
@@ -216,7 +216,7 @@ export default function GemTourism() {
       <section className="py-14 sm:py-20 lg:py-24 bg-ink text-white relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none opacity-40" style={{ background: 'radial-gradient(700px 400px at 80% 20%, rgba(47,76,219,0.45) 0%, transparent 60%), radial-gradient(500px 300px at 10% 90%, rgba(201,161,74,0.25) 0%, transparent 60%)' }} />
         <div className="relative container-x">
-          <Reveal><div className="max-w-3xl mb-14"><div className="text-xs tracking-[0.3em] uppercase text-gold font-bold mb-4">Transparent Pricing</div><h2 className="font-display text-2xl lg:text-3xl xl:text-4xl font-medium leading-tight mb-4">No hidden fees.<br /><span className="text-gold italic">Just 10% of your purchase.</span></h2><p className="text-white/70 text-sm">Our tour service fee is simple: 10% of the total value of gems you purchase. Transport, accommodation, meals and guide services are all included. Gem certification is included too. Island-wide sightseeing is quoted separately upfront.</p></div></Reveal>
+          <Reveal><div className="max-w-3xl mb-14"><div className="text-xs tracking-[0.3em] uppercase text-gold font-bold mb-4">Transparent Pricing</div><h2 className="font-display text-2xl lg:text-3xl xl:text-4xl font-medium leading-tight mb-4">No hidden fees.<br />Just 10% of your purchase.</h2><p className="text-white/70 text-sm">Our tour service fee is simple: 10% of the total value of gems you purchase. Transport, accommodation, meals and guide services are all included. Gem certification is included too. Island-wide sightseeing is quoted separately upfront.</p></div></Reveal>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {pricingPoints.map(({ icon: Icon, title, text }, i) => (
               <Reveal key={title} delay={i * 0.08}>
@@ -281,7 +281,7 @@ export default function GemTourism() {
       <section className="py-12 sm:py-16 lg:py-20 bg-ink text-white">
         <div className="container-x">
           <div className="grid lg:grid-cols-[1.4fr_1fr] gap-10 items-center">
-            <Reveal><div><div className="text-xs tracking-[0.3em] uppercase text-gold font-bold mb-3">Ready to Experience Ceylon?</div><h2 className="font-display text-2xl lg:text-3xl font-medium leading-tight mb-3">Register today.<br /><span className="text-gold italic">We{'\u2019'}ll take it from there.</span></h2><p className="text-white/70 max-w-xl text-sm">Send us a message or chat on WhatsApp. Our tour coordinator will be in touch within 24 hours.</p></div></Reveal>
+            <Reveal><div><div className="text-xs tracking-[0.3em] uppercase text-gold font-bold mb-3">Ready to Experience Ceylon?</div><h2 className="font-display text-2xl lg:text-3xl font-medium leading-tight mb-3">Register today.<br />We{'\u2019'}ll take it from there.</h2><p className="text-white/70 max-w-xl text-sm">Send us a message or chat on WhatsApp. Our tour coordinator will be in touch within 24 hours.</p></div></Reveal>
             <Reveal delay={0.15}><div className="flex flex-wrap gap-4 lg:justify-end">
               <Link to="/contact" className="inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-semibold text-[0.82rem] bg-white text-ink hover:bg-cream transition-all">Register Now <ArrowRight size={16} strokeWidth={2.4} /></Link>
               <a href={whatsappHref("Hi! I'd like to register for a gem tour in Sri Lanka.")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-semibold text-[0.82rem] border border-white/25 text-white hover:bg-white/10 transition-all">Chat on WhatsApp</a>

@@ -198,7 +198,6 @@ function SlideText({ slide, onTypingComplete, instant = false }) {
         transition={{ duration: 0.5, delay: 0.05 }}
         className="inline-flex items-center gap-2 text-[0.65rem] tracking-[0.28em] uppercase text-sapphire font-bold mb-4"
       >
-        <span className="block w-7 h-px bg-sapphire" />
         {slide.eyebrow}
       </motion.span>
 
@@ -308,7 +307,7 @@ function TypingHeadline({ prefix, em, suffix, onDone, instant = false }) {
   return (
     <>
       <span>{preStr}</span>
-      {emStr && <em className="not-italic text-sapphire" style={{ fontStyle: 'italic' }}>{emStr}</em>}
+      {emStr && <em className="not-italic">{emStr}</em>}
       <span>{sufStr}</span>
       <span className="typed-caret" aria-hidden="true" />
     </>

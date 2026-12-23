@@ -189,7 +189,7 @@ export default function GemologyProgram() {
           <Reveal delay={0.05}>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.04] tracking-tight text-ink max-w-5xl mb-6">
               Our mines aren't just mines.<br />
-              <span className="text-sapphire italic font-medium">They're gardens.</span>
+              They're gardens.
             </h2>
           </Reveal>
 
@@ -352,7 +352,7 @@ export default function GemologyProgram() {
                 </div>
                 <h2 className="font-display text-2xl lg:text-3xl xl:text-4xl font-medium leading-[1.1] mb-5">
                   Trust isn't issued.<br />
-                  <span className="text-gold italic">It's experienced.</span>
+                  It's experienced.
                 </h2>
                 <p className="text-white/75 text-sm leading-relaxed mb-5">
                   When a buyer walks through our garden mine, they don't just see gems coming out of the ground, they see how we treat the land, our people, and our visitors. They taste the tea from the canteen. They watch a sapphire emerge from a sieve. They leave with a story that no glossy brochure can tell.
@@ -492,7 +492,7 @@ export default function GemologyProgram() {
                   Come See For Yourself
                 </div>
                 <h2 className="font-display text-2xl lg:text-3xl font-medium leading-tight mb-3">
-                  Visit the mine that <em className="text-gold not-italic" style={{ fontStyle: 'italic' }}>blooms</em>.
+                  Visit the mine that blooms.
                 </h2>
                 <p className="text-white/70 max-w-xl text-sm">
                   Whether you're a serious buyer, a curious student, or a partner institute, we'd love to host you. Tell us when, and we'll plan the rest.

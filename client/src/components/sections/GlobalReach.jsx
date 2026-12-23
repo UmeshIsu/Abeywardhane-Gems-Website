@@ -95,10 +95,10 @@ export default function GlobalReach() {
       <div className="relative container-x" ref={ref}>
         <div className="grid lg:grid-cols-[1fr_1fr] gap-12 items-center mb-12 lg:mb-16">
           <div>
-            <Reveal><span className="eyebrow !text-electric before:!bg-electric">Global Reach</span></Reveal>
+            <Reveal><span className="eyebrow !text-electric">Global Reach</span></Reveal>
             <Reveal delay={0.1}>
               <h2 className="font-display font-medium leading-[1.1] tracking-tight mb-5" style={{ fontSize: 'clamp(1.6rem,3.2vw,2.4rem)' }}>
-                Ceylon gems, delivered to the<br className="hidden sm:block" /> world's <span className="italic text-frost">leading markets</span>.
+                Ceylon gems, delivered to the<br className="hidden sm:block" /> world's leading markets.
               </h2>
             </Reveal>
             <Reveal delay={0.2}>
